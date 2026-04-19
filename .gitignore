@@ -1,0 +1,48 @@
+
+# =========================
+# VIRTUAL ENVIRONMENT
+# =========================
+venv/
+env/
+.venv/
+
+# =========================
+# PYTHON CACHE
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# JUPYTER NOTEBOOK CHECKPOINTS
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# DATA FILES (OPTIONAL - IMPORTANT)
+# Avoid uploading raw/generated datasets
+# =========================
+data/raw_expenses.csv
+data/cleaned_expenses.csv
+
+# =========================
+# STREAMLIT CACHE
+# =========================
+.streamlit/
+
+# =========================
+# LOG FILES
+# =========================
+*.log
+
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# ENV FILES (if used later)
+# =========================
+.env
