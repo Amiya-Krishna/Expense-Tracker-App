@@ -166,6 +166,8 @@ Basic machine learning integration
 
 Amiya Krishna Chaurasiya
 
+Portfolio: https // amiya-krishna-portfolio.vercel.app
+
 GitHub: https://github.com/Amiya-Krishna
 
 LinkedIn: https://www.linkedin.com/in/amiya-krishna
